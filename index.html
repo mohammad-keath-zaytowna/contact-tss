@@ -5,180 +5,72 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>TSS Contacts</title>
     <meta name="description" content="Contact cards for Techno Smart Solutions." />
-    <link rel="icon" type="image/x-icon" href="/assets/icon.jpeg" />
+    <link rel="icon" type="image/jpeg" href="/assets/icon.jpeg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap"
       rel="stylesheet"
     />
-    <style>
-      @font-face {
-        font-family: "URBANE";
-        src: url("fonts/Urbane-Light.woff2") format("woff2");
-        font-weight: 400;
-        font-style: normal;
-        font-display: swap;
-      }
-      @font-face {
-        font-family: "URBANE";
-        src: url("fonts/Urbane-Medium.woff2") format("woff2");
-        font-weight: 600;
-        font-style: normal;
-        font-display: swap;
-      }
-      @font-face {
-        font-family: "URBANE";
-        src: url("fonts/Urbane-Bold.woff2") format("woff2");
-        font-weight: 700;
-        font-style: normal;
-        font-display: swap;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        margin: 0;
-        min-height: 100vh;
-        font-family: "URBANE", "Cairo", system-ui, sans-serif;
-        text-rendering: optimizeLegibility;
-        background: #efefef;
-        color: #1d2430;
-        display: grid;
-        place-items: center;
-        padding: 24px 16px;
-      }
-      .card {
-        width: min(420px, 100%);
-        background: #fff;
-        border-radius: 10px;
-        overflow: hidden;
-        box-shadow:
-          0 28px 70px rgba(0, 0, 0, 0.35),
-          0 10px 24px rgba(0, 0, 0, 0.22);
-      }
-      @media screen and (max-width: 600px) {
-        .card {
-          width: 100vw;
-          min-height: 100vh;
-          border-radius: 0;
-        }
-      }
-      .top {
-        background-image: url("/assets/logo.jpeg");
-        background-size: cover;
-        background-position: center;
-        min-height: 180px;
-        padding: 28px 18px 24px;
-        color: #fff;
-        text-align: center;
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
-      }
-      .title {
-        margin: 86px 0 4px;
-        font-size: 22px;
-        font-weight: 700;
-        text-shadow: 0 1px 0 rgba(0, 0, 0, 0.28);
-      }
-      .subtitle {
-        margin: 0;
-        font-size: 13px;
-        opacity: 0.9;
-        letter-spacing: 0.4px;
-        text-shadow: 0 1px 0 rgba(0, 0, 0, 0.28);
-      }
-      .list {
-        padding: 8px 0 12px;
-      }
-      a.row {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 16px 18px;
-        text-decoration: none;
-        color: inherit;
-        border-top: 1px solid #efefef;
-      }
-      a.row:first-child {
-        border-top: 0;
-      }
-      .name {
-        margin: 0;
-        font-size: 16px;
-        font-weight: 700;
-      }
-      .role {
-        margin: 4px 0 0;
-        font-size: 13px;
-        color: #8a96a3;
-      }
-      .go {
-        color: #18c6bf;
-        font-weight: 700;
-        font-size: 13px;
-        letter-spacing: 0.4px;
-      }
-    </style>
+    <link rel="stylesheet" href="/assets/card.css" />
   </head>
   <body>
-    <main class="card">
-      <header class="top">
-        <h1 class="title">بطاقات التواصل</h1>
-        <p class="subtitle">TECHNO SMART SOLUTIONS</p>
-      </header>
-      <nav class="list" aria-label="contacts">
-        <a class="row" href="munzer.html">
-          <div>
-            <p class="name">منذر زيتونة</p>
-            <p class="role">CEO</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-        <a class="row" href="ahmad.html">
-          <div>
-            <p class="name">أحمد جمال الدين</p>
-            <p class="role">Partner</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-        <a class="row" href="ghyath.html">
-          <div>
-            <p class="name">غياث خلف</p>
-            <p class="role">Seller</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-        <a class="row" href="ward.html">
-          <div>
-            <p class="name">ورد ديركي</p>
-            <p class="role">Seller</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-        <a class="row" href="zuhair.html">
-          <div>
-            <p class="name">زهير ظاظا</p>
-            <p class="role">Seller</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-        <a class="row" href="mohamed.html">
-          <div>
-            <p class="name">محمد الجيرودي</p>
-            <p class="role">Seller</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-        <a class="row" href="ammar.html">
-          <div>
-            <p class="name">عمار الشقالي</p>
-            <p class="role">Seller</p>
-          </div>
-          <span class="go">OPEN</span>
-        </a>
-      </nav>
+    <main class="phone">
+      <div class="brand" role="img" aria-label="TSS - Techno Smart Solutions"></div>
+      <div class="sheet">
+        <h1 class="name">بطاقات التواصل</h1>
+        <nav class="list" aria-label="جهات الاتصال">
+          <a class="row" href="munzer.html">
+            <div class="text">
+              <p class="primary">منذر زيتونة</p>
+              <p class="secondary">مدير عام</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="row" href="ahmad.html">
+            <div class="text">
+              <p class="primary">أحمد جمال الدين</p>
+              <p class="secondary">شريك</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="row" href="ghyath.html">
+            <div class="text">
+              <p class="primary">غياث خلف</p>
+              <p class="secondary">مبيعات</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="row" href="ward.html">
+            <div class="text">
+              <p class="primary">ورد ديركي</p>
+              <p class="secondary">مبيعات</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="row" href="zuhair-zaza.html">
+            <div class="text">
+              <p class="primary">زهير ظاظا</p>
+              <p class="secondary">مبيعات</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="row" href="mohamed.html">
+            <div class="text">
+              <p class="primary">محمد الجيرودي</p>
+              <p class="secondary">مبيعات</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="row" href="ammar.html">
+            <div class="text">
+              <p class="primary">عمار الشقالي</p>
+              <p class="secondary">مبيعات</p>
+            </div>
+            <svg class="icon next" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </nav>
+      </div>
     </main>
   </body>
 </html>

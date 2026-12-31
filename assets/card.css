@@ -1,0 +1,205 @@
+@font-face {
+  font-family: "URBANE";
+  src: url("../fonts/Urbane-Light.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "URBANE";
+  src: url("../fonts/Urbane-Medium.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "URBANE";
+  src: url("../fonts/Urbane-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  --navy: #1c3144;
+  --teal: #63c6bd; /* printed card */
+  --muted: #566573;
+  --line: #e3e9ec;
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 32px 0;
+  background: #e8eeef;
+  color: var(--navy);
+  font-family: "URBANE", "Cairo", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+.icon {
+  width: 24px;
+  height: 24px;
+  flex: none;
+  fill: currentColor;
+}
+
+.phone {
+  width: min(420px, 100%);
+  overflow: hidden;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(28, 49, 68, 0.16);
+}
+
+/* Logo band; the text sits on the white sheet below so it is always readable */
+.brand {
+  aspect-ratio: 375 / 150;
+  background: var(--navy) url("logo.jpeg") top center / cover no-repeat;
+}
+.sheet {
+  position: relative;
+  margin-top: -24px;
+  padding: 24px 20px 16px;
+  background: #fff;
+  border-radius: 20px 20px 0 0;
+}
+.name {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.name[lang="ar"] {
+  text-align: left;
+}
+.role {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.save {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 54px;
+  margin-top: 16px;
+  border-radius: 12px;
+  background: var(--navy);
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+}
+.save:active {
+  background: #12222f;
+}
+.actions {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 12px;
+}
+.actions a {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 66px;
+  border-radius: 12px;
+  background: var(--teal);
+  font-size: 14px;
+  font-weight: 700;
+}
+.actions a:active {
+  background: #4fb3aa;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 64px;
+  padding: 10px 0;
+}
+.row + .row {
+  border-top: 1px solid var(--line);
+}
+.text {
+  min-width: 0;
+  flex: 1;
+}
+.primary,
+.secondary {
+  margin: 0;
+  line-height: 1.3;
+}
+.primary {
+  font-size: 17px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.secondary {
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.next {
+  color: var(--muted);
+}
+[dir="rtl"] .next {
+  transform: scaleX(-1);
+}
+.list {
+  margin-top: 12px;
+}
+
+@media (hover: hover) {
+  .save:hover {
+    background: #274460;
+  }
+  .actions a:hover {
+    background: #7ad2ca;
+  }
+  a.row:hover .primary {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    display: block;
+    padding: 0;
+    background: #fff;
+  }
+  .phone {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .sheet {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
+  }
+  /* keeps Save contact at the bottom of the screen */
+  .sheet > section {
+    margin-bottom: auto;
+  }
+}
